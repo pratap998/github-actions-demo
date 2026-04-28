@@ -28,4 +28,4 @@ jobs:
         npm test
 
     - name: Docker Build
-      run: docker build -t demo-app ./app
+      run: docker build -t demo-app -f app/Dockerfile app
